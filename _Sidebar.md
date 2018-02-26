@@ -1,0 +1,1 @@
+* [Wiki Home](/mrmin123/kcauto-kai/wiki/)
