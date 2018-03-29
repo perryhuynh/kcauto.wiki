@@ -12,6 +12,8 @@ All browsers, viewers, and operating systems are compatible as long as the entir
 5. Run Kantai Collection in your favorite browser or viewer
 6. Run kcauto-kai using the command `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto-kai>/kcauto-kai.sikuli` (replacing `<path_to_sikuli>` and `<path_to_kcauto-kai>` with the correct directories for your installs); you can also use the [RunCmd tab](https://mrmin123.github.io/kcauto-kai/#runcmd) of the web interface to help generate the command
 
+If you have issues installing or getting kcauto-kai to run, please refer to the [FAQ](mrmin123/kcauto-kai/wiki/FAQ) before opening an issue ticket.
+
 # Tips and Tricks
 
 * You can create a batch/bash file or alias to launch kcauto-kai with ease
