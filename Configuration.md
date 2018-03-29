@@ -1,10 +1,14 @@
+Short of modifying the code directly, there are three primary places to modify the behavior and settings of kcauto-kai: the command line via [command line arguments](#command-line-arguments), the [config file](#config-file)(s), and the [globals file](#globals-file). Each have their purpose and assumptions made on how often they need to or should be modified.
+
 ### Command line arguments
 
 > *Main page: [Command Line Arguments](/mrmin123/kcauto-kai/wiki/Command-Line-Arguments)*
 
 Adding additional command line arguments when running kcauto-kai opens up some additional functionality, primarily meant for advanced/power users or debugging purposes.
 
-### `config.ini`
+***
+
+### Config file
 
 `config.ini` contains much of the user-editable settings for kcauto-kai. Due to its length and complexity the documentation is split by sections in the config file:
 
@@ -16,7 +20,9 @@ Adding additional command line arguments when running kcauto-kai opens up some a
 * [ShipSwitcher]()
 * [Quests]()
 
-### `kca_globals.py`
+***
+
+### Globals file
 
 > *Main page: [Globals](/mrmin123/kcauto-kai/wiki/Globals)*
 
