@@ -10,7 +10,7 @@ Adding additional command line arguments when running kcauto-kai opens up some a
 
 ### Config file
 
-`config.ini` contains much of the user-editable settings for kcauto-kai. Due to its length and complexity the documentation is split by sections in the config file:
+The config file (`config.ini` or other files based off of it) contains much of the user-editable settings for kcauto-kai. Changes to this file, and thus the settings in this file, are hot-reloadable, meaning that they can take effect without stopping and restarting kcauto-kai. Due to its length and complexity of the config file the documentation is split into sections:
 
 * [General]()
 * [ScheduledSleep]()
