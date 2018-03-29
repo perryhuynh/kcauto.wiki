@@ -4,7 +4,7 @@ Command line arguments can be passed into kcauto-kai by appending the run comman
 
 ### `cfg`
 
-Usage: `java sikulix.jar -r <path_to_kcauto_kai> -- cfg <config_file_name>`
+Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- cfg <config_file_name>`
 
 By default, kcauto-kai loads the `config.ini` found in the root `kcauto-kai` directory. From a usage perspective, it is entirely possible that the user would like to create separate config files for specific purposes for reuse in the future.
 
