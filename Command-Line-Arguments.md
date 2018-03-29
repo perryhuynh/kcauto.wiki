@@ -10,8 +10,12 @@ By default, kcauto-kai loads the `config.ini` found in the root `kcauto-kai` dir
 
 The user can decide to load this separate config by using the hot-reload functionality and replacing the contents of the existing `config.ini` with the content of their separate config file, or by stopping kcauto-kai and re-running it with the `cfg` parameter and passing in the name of the config file they would like to use.
 
-For example, if one has a separate `orel.cfg` with the configuration set up specifically for Orel cruising, the user can stop the script, and add the ` -- cfg orel.ini` parameter to their kauto-kai run command. This will load kcauto-kai with the configuration specified in `orel.ini` without modifying the contents of either `config.ini` or `orel.ini`.
+For example, if one has a separate `orel.cfg` with the configuration set up specifically for Orel cruising, the user can stop the script, and add the ` -- cfg orel.ini` parameter to their kauto-kai run command. This will load kcauto-kai with the configuration specified in `orel.ini` without modifying the contents of either `config.ini` or `orel.ini`. Note that `orel.ini` should also be in the root `kcauto-kai` directory.
 
 ### `debug`
 
+Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debug <image_file_name> <optional:match_similarity>`
+
 ### `debugc`
+
+Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debugc <image_file_name> <optional:match_similarity>`
