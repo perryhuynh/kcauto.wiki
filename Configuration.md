@@ -1,5 +1,7 @@
 Short of modifying the code directly, there are three primary places to modify the behavior and settings of kcauto-kai: the command line via [command line arguments](#command-line-arguments), the [config file](#config-file)(s), and the [globals file](#globals-file). Each have their purpose and assumptions made on how often they need to or should be modified.
 
+***
+
 ### Command line arguments
 
 > *Main page: [Command Line Arguments](/mrmin123/kcauto-kai/wiki/Command-Line-Arguments)*
