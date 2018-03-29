@@ -14,18 +14,18 @@ Adding additional command line arguments when running kcauto-kai opens up some a
 
 The config file (`config.ini` or other files based off of it) contains much of the user-editable settings for kcauto-kai. Changes to this file, and thus the settings in this file, are hot-reloadable, meaning that they can take effect without stopping and restarting kcauto-kai. Due to its length and complexity of the config file the documentation is split into sections:
 
-* [General](https://github.com/mrmin123/kcauto-kai/wiki/Config---General-section)
-* [ScheduledSleep](https://github.com/mrmin123/kcauto-kai/wiki/Config---ScheduledSleep-section) (WIP)
-* [Expedition](https://github.com/mrmin123/kcauto-kai/wiki/Config---Expeditions-section) (WIP)
-* [PvP](https://github.com/mrmin123/kcauto-kai/wiki/Config---PvP-section) (WIP)
-* [Combat](https://github.com/mrmin123/kcauto-kai/wiki/Config---Combat-section) (WIP)
-* [ShipSwitcher](https://github.com/mrmin123/kcauto-kai/wiki/Config---ShipSwitcher-section) (WIP)
-* [Quests](https://github.com/mrmin123/kcauto-kai/wiki/Config---Quests-section) (WIP)
+* [General](https://github.com/mrmin123/kcauto-kai/wiki/Config:-General-section)
+* [ScheduledSleep](https://github.com/mrmin123/kcauto-kai/wiki/Config:-ScheduledSleep-section)
+* [Expedition](https://github.com/mrmin123/kcauto-kai/wiki/Config:-Expeditions-section)
+* [PvP](https://github.com/mrmin123/kcauto-kai/wiki/Config:-PvP-section)
+* [Combat](https://github.com/mrmin123/kcauto-kai/wiki/Config:-Combat-section)
+* [ShipSwitcher](https://github.com/mrmin123/kcauto-kai/wiki/Config:-ShipSwitcher-section)
+* [Quests](https://github.com/mrmin123/kcauto-kai/wiki/Config:-Quests-section)
 
 ***
 
 ### Globals file
 
-> *Main page: [Globals](/mrmin123/kcauto-kai/wiki/Globals) (WIP)*
+> *Main page: [Globals](/mrmin123/kcauto-kai/wiki/Globals)*
 
 `kca_globals.py` contains some additional settings meant for the advanced/power user of kcauto-kai. The variables contained in this file vary in scope and consequences across kcauto-kai's functionality.
