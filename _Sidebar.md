@@ -1,4 +1,4 @@
-kcauto-kai Wiki
+**kcauto-kai Wiki**
 
 * [Wiki Home](/mrmin123/kcauto-kai/wiki/)
 * [**Installation and Usage**](https://github.com/mrmin123/kcauto-kai/wiki/Installation-and-Usage)
@@ -18,4 +18,4 @@ kcauto-kai Wiki
 
 ***
 
-Developer's Corner
+**Developer's Corner**
