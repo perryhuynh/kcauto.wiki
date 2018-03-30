@@ -1,19 +1,55 @@
-The `[ScheduledSleep]` section of the config file configures the ScheduledSleep module of kcauto-kai.
+The `[ScheduledSleep]` section of the config file configures the ScheduledSleep module of kcauto-kai. It is highly recommended that at least one of the ScheduledSleep settings are turned on, as an excessive number of combat sorties and/or expeditions has been known to cause catbombs.
 
-#### SleepEnabled
+#### `SleepEnabled`
 
-#### SleepStartTime
+Whether or not the global ScheduledSleep of kcauto-kai should be enabled. This will make the entirety of kcauto-kai to pause at the specified Start Time for the specified Length every day.
 
-#### SleepLength
+> **Valid values**: `True` to enable global ScheduledSleep, `False` otherwise
 
-#### ExpeditionSleepEnabled
+#### `SleepStartTime`
 
-#### ExpeditionSleepStartTime
+When the global ScheduledSleep should begin, specified in HHMM 24-hour format.
 
-#### ExpeditionSleepLength
+> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
 
-#### CombatSleepEnabled
+#### `SleepLength`
 
-#### CombatSleepStartTime
+How many hours the global ScheduledSleep should last for.
 
-#### CombatSleepLength
+> **Valid values: integer or float**
+
+#### `ExpeditionSleepEnabled`
+
+Whether or not the ScheduledSleep of the Expedition module should be enabled. This will make the Expedition module to pause at the specified Start Time for the specified Length every day.
+
+> **Valid values**: `True` to enable Expedition ScheduledSleep, `False` otherwise
+
+#### `ExpeditionSleepStartTime`
+
+When the Expedition ScheduledSleep should begin, specified in HHMM 24-hour format.
+
+> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
+
+#### `ExpeditionSleepLength`
+
+How many hours the Expedition module's ScheduledSleep should last for.
+
+> **Valid values: integer or float**
+
+#### `CombatSleepEnabled`
+
+Whether or not the ScheduledSleep of the Combat module should be enabled. This will make the Combat module to pause at the specified Start Time for the specified Length every day.
+
+> **Valid values**: `True` to enable Combat ScheduledSleep, `False` otherwise
+
+#### `CombatSleepStartTime`
+
+When the Combat ScheduledSleep should begin, specified in HHMM 24-hour format.
+
+> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
+
+#### `CombatSleepLength`
+
+How many hours the Combat module's ScheduledSleep should last for.
+
+> **Valid values: integer or float**
