@@ -41,7 +41,9 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 *Optional.* Comma-delimited list of custom formations, specified in the format [combat node count|node name]:[formation]. The Live Combat engine supports custom formations by both combat node count and node name, while the Legacy combat engine only supports custom formations by combat node count.
 
 > **Valid single-fleet formation values**: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`, `vanguard`; `vanguard` and `double_line` are automatically used as fallbacks
+
 > **Valid combined-fleet formation values**: `combinedfleet_1`, `combinedfleet_2`, `combinedfleet_3`, `combinedfleet_4`; `combinedfleet_4` and `combinedfleet_2` are always used as fallbacks
+
 > **Examples**: `4:line_abreast` will select the line abreast formation at the 4th combat node, `E:vanguard` will select the vanguard formation at node E (Live Engine only)
 
 #### `NightBattles`
