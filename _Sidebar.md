@@ -12,6 +12,7 @@
     * [Combat](/mrmin123/kcauto-kai/wiki/Config:-Combat-section)
     * [ShipSwitcher](/mrmin123/kcauto-kai/wiki/Config:-ShipSwitcher-section)
     * [Quests](/mrmin123/kcauto-kai/wiki/Config:-Quests-section)
+  * [Globals](/mrmin123/kcauto-kai/wiki/Globals)
 * [**Contact and Support**](https://github.com/mrmin123/kcauto-kai/wiki/Contact-and-Support)
 * [**FAQ**](https://github.com/mrmin123/kcauto-kai/wiki/FAQ)
 * [**Changelog**](https://github.com/mrmin123/kcauto-kai/blob/master/CHANGELOG.md)
