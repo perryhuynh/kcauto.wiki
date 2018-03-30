@@ -32,13 +32,13 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `NodeSelects`
 
-*Optional.* Comma-delimited list of any node selects to do, specified in the format [current node]>[selected node]. Coordinates are specified in the map's corresponding JSON file.
+*Optional.* Comma-separated list of any node selects to do, specified in the format [current node]>[selected node]. Coordinates are specified in the map's corresponding JSON file.
 
 > **Examples**: `A>E, B>F` means that if the fleet is at node A, node E will be selected, and if the fleet is at node B, node F will be selected
 
 #### `Formations`
 
-*Optional.* Comma-delimited list of custom formations, specified in the format [combat node count|node name]:[formation]. The Live Combat engine supports custom formations by both combat node count and node name, while the Legacy combat engine only supports custom formations by combat node count.
+*Optional.* Comma-separated list of custom formations, specified in the format [combat node count|node name]:[formation]. The Live Combat engine supports custom formations by both combat node count and node name, while the Legacy combat engine only supports custom formations by combat node count.
 
 > **Valid single-fleet formations**: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`, `vanguard`; `vanguard` and `double_line` are automatically used as fallbacks
 
@@ -48,7 +48,7 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `NightBattles`
 
-*Optional.* Comma-delimited list of custom night battle selections, specified in the format [combat node count|node name]:[True|False]. True will conduct night battle, False will not. The Live Combat engine supports custom night battle selections by both combat node count and node name, while the Legacy combat engine only supports custom night battle selections by combat node count.
+*Optional.* Comma-separated list of custom night battle selections, specified in the format [combat node count|node name]:[True|False]. True will conduct night battle, False will not. The Live Combat engine supports custom night battle selections by both combat node count and node name, while the Legacy combat engine only supports custom night battle selections by combat node count.
 
 > **Examples**: `4:True` will conduct night battle at the 4th combat node, `E:False` will decline night battle at node E (Live Engine only)
 
@@ -72,19 +72,19 @@ The maximum repair time a ship can have before the Repair module automatically u
 
 #### `LBASGroups`
 
-*Optional.* Comma delimited list of LBAS groups to enable for the sortie. Enabled groups will be resupplied and their fatigue checked (if the `CheckFatigue` [`MiscOption`](#miscoptions) is enabled) pre-sortie.
+*Optional.* Comma separated list of LBAS groups to enable for the sortie. Enabled groups will be resupplied and their fatigue checked (if the `CheckFatigue` [`MiscOption`](#miscoptions) is enabled) pre-sortie.
 
 > **Valid LBAS groups**: `1` ~ `3`
 
 #### `LBASGroup1Nodes`, `LBASGroup2Nodes`, and `LBASGroup3Nodes`
 
-*Optional.* Zero or two comma-delimited Nodes that the active LBAS Group should be assigned to. Zero implies that the LBAS Group is on Air Defense duties (no nodes specified).
+*Optional.* Zero or two comma-separated Nodes that the active LBAS Group should be assigned to. Zero implies that the LBAS Group is on Air Defense duties (no nodes specified).
 
 > **Examples**: `A, E` means that the LBAS Group will be assigned to nodes A and E; ` ` (empty string) means that the LBAS Group is on Air Defense so it will be resupplied but not assigned any nodes
 
 #### `MiscOptions`
 
-*Optional.* Comma-delimited list of valid miscellaneous options.
+*Optional.* Comma-separated list of valid miscellaneous options.
 
 * `CheckFatigue` &mdash; checks the Fleet and active LBAS Groups' fatigue/morale. If they are fatigued, the combat will be delayed until their morale naturally recovers. For LBAS Groups they will be set to Rest mode during this duration.
 * `ReserveDocks` &mdash; if there is only one repair dock available while repairing, the remaining ships that must be repaired will be bucketed by default, regardless of their repair timer.
