@@ -16,7 +16,7 @@ When the global ScheduledSleep should begin, specified in HHMM 24-hour format.
 
 How many hours the global ScheduledSleep should last for.
 
-> **Valid values: integer or float**
+> **Valid values**: integer or float
 
 #### `ExpeditionSleepEnabled`
 
