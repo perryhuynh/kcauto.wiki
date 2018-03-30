@@ -1,4 +1,4 @@
-The `[Combat]` section of the config file configures the Combat module of kcauto-kai.
+The `[Combat]` section of the config file configures the Combat and Repair modules of kcauto-kai.
 
 #### `Enabled`
 
@@ -22,13 +22,13 @@ Specify which Combat engine kcauto-kai should use for sorties. The Live Combat e
 
 Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are only valid when there is an Event occurring **and** kcauto-kai has been updated with the necessary assets for the maps (map panel image and map JSON). Please check the issue tracker for an [issue marked with the event tag](https://github.com/mrmin123/kcauto-kai/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aevent+) when an event is occurring. Typically these assets are maintained in a separate branch for the duration of the event.
 
-> **Valid values*: `1-1` ~ `6-5`, `E-1` ~ `E-8` (when applicable)
+> **Valid values**: `1-1` ~ `6-5`, `E-1` ~ `E-8` (when applicable)
 
 #### `CombatNodes`
 
 *Optional.* Max number of combat nodes the fleet should go through. After hitting this number of combat nodes, kcauto-kai will retreat from battle.
 
-> **Valid values*: any positive integer
+> **Valid values**: any positive integer
 
 #### `NodeSelects`
 
@@ -38,27 +38,29 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `Formations`
 
-*Optional.* Comma-delimited 
+*Optional.* Comma-delimited list of custom formations, specified in the format [combat node count|node name]:[formation]. The Live Combat engine supports custom formations by both combat node count and node name, while the Legacy combat engine only supports custom formations by combat node count.
 
-> **Examples**:
+> **Valid single-fleet formation values**: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`, `vanguard`; `vanguard` and `double_line` are automatically used as fallbacks
+> **Valid combined-fleet formation values**: `combinedfleet_1`, `combinedfleet_2`, `combinedfleet_3`, `combinedfleet_4`; `combinedfleet_4` and `combinedfleet_2` are always used as fallbacks
+> **Examples**: `4:line_abreast` will select the line abreast formation at the 4th combat node, `E:vanguard` will select the vanguard formation at node E (Live Engine only)
 
 #### `NightBattles`
 
-*Optional.*
+*Optional.* Comma-delimited list of custom night battle selections, specified in the format [combat node count|node name]:[True|False]. True will conduct night battle, False will not. The Live Combat engine supports custom night battle selections by both combat node count and node name, while the Legacy combat engine only supports custom night battle selections by combat node count.
 
-> **Examples**:
+> **Examples**: `4:True` will conduct night battle at the 4th combat node, `E:False` will decline night battle at node E (Live Engine only)
 
 #### `RetreatLimit`
 
 The damage threshold at which if any of the ship(s) in the fleet(s) are at or above the specified damage threshold, kcauto-kai will retreat from the sortie.
 
-> **Valid values**: `heavy`, `moderate`, `minor`
+> **Valid values**: `heavy` (taiha), `moderate` (chuuha), `minor` (shouha)
 
 #### `RepairLimit`
 
 The damage threshold at which ship(s) in the fleet will be repaired. This damage threshold is also used during the pre-sortie fleet check: if any of the ships are at or above this limit pre-sortie, the sortie will be cancelled and the ship(s) repaired.
 
-> **Valid values**: `heavy`, `moderate`, `minor`
+> **Valid values**: `heavy` (taiha), `moderate` (chuuha), `minor` (shouha)
 
 #### `RepairTimeLimit`
 
