@@ -28,13 +28,13 @@ Whether or not the ScheduledSleep of the Expedition module should be enabled. Th
 
 When the Expedition ScheduledSleep should begin, specified in HHMM 24-hour format.
 
-> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
+> **Valid values**: 4-digit number between 0000 and 2359 (with leading 0s)
 
 #### `ExpeditionSleepLength`
 
 How many hours the Expedition module's ScheduledSleep should last for.
 
-> **Valid values: integer or float**
+> **Valid values**: integer or float
 
 #### `CombatSleepEnabled`
 
@@ -46,10 +46,10 @@ Whether or not the ScheduledSleep of the Combat module should be enabled. This w
 
 When the Combat ScheduledSleep should begin, specified in HHMM 24-hour format.
 
-> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
+> **Valid values**: 4-digit number between 0000 and 2359 (with leading 0s)
 
 #### `CombatSleepLength`
 
 How many hours the Combat module's ScheduledSleep should last for.
 
-> **Valid values: integer or float**
+> **Valid values**: integer or float
