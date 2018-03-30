@@ -32,13 +32,13 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `NodeSelects`
 
-*Optional.* Comma delimited list of any node selects to do, specified in the format [current node]>[selected node]. Coordinates are specified in the map's corresponding JSON file.
+*Optional.* Comma-delimited list of any node selects to do, specified in the format [current node]>[selected node]. Coordinates are specified in the map's corresponding JSON file.
 
 > **Examples**: `A>E, B>F` means that if the fleet is at node A, node E will be selected, and if the fleet is at node B, node F will be selected
 
 #### `Formations`
 
-*Optional.*
+*Optional.* Comma-delimited 
 
 > **Examples**:
 
@@ -50,15 +50,21 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `RetreatLimit`
 
-The damage threshold at which kcauto-kai will retreat the fleet from its sortie. Any 
+The damage threshold at which if any of the ship(s) in the fleet(s) are at or above the specified damage threshold, kcauto-kai will retreat from the sortie.
 
 > **Valid values**: `heavy`, `moderate`, `minor`
 
 #### `RepairLimit`
 
+The damage threshold at which ship(s) in the fleet will be repaired. This damage threshold is also used during the pre-sortie fleet check: if any of the ships are at or above this limit pre-sortie, the sortie will be cancelled and the ship(s) repaired.
+
 > **Valid values**: `heavy`, `moderate`, `minor`
 
 #### `RepairTimeLimit`
+
+The maximum repair time a ship can have before the Repair module automatically uses a bucket, specified in HHMM 24-hour format. To skip the timer check and always use a bucket, use the value `0000`. To never use a bucket, specify `9999` (overridden by the `ReserveDocks` [`MiscOption`](#miscoptions)).
+
+> **Valid values**: 4-digit number between 0000 and 2359 (with leading 0s)
 
 #### `LBASGroups`
 
