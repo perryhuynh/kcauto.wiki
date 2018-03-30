@@ -4,7 +4,7 @@ The `[ScheduledSleep]` section of the config file configures the ScheduledSleep 
 
 Whether or not the global ScheduledSleep of kcauto-kai should be enabled. This will make the entirety of kcauto-kai to pause at the specified Start Time for the specified Length every day.
 
-> **Valid values**: `True` to enable global ScheduledSleep, `False` otherwise
+> **Valid values**: `True` to enable global ScheduledSleep, `False` to disable
 
 #### `SleepStartTime`
 
@@ -22,7 +22,7 @@ How many hours the global ScheduledSleep should last for.
 
 Whether or not the ScheduledSleep of the Expedition module should be enabled. This will make the Expedition module to pause at the specified Start Time for the specified Length every day.
 
-> **Valid values**: `True` to enable Expedition ScheduledSleep, `False` otherwise
+> **Valid values**: `True` to enable Expedition ScheduledSleep, `False` to disable
 
 #### `ExpeditionSleepStartTime`
 
@@ -40,7 +40,7 @@ How many hours the Expedition module's ScheduledSleep should last for.
 
 Whether or not the ScheduledSleep of the Combat module should be enabled. This will make the Combat module to pause at the specified Start Time for the specified Length every day.
 
-> **Valid values**: `True` to enable Combat ScheduledSleep, `False` otherwise
+> **Valid values**: `True` to enable Combat ScheduledSleep, `False` to disable
 
 #### `CombatSleepStartTime`
 
