@@ -1,4 +1,4 @@
-The [PvP] section of the config file configures the Expedition module of kcauto-kai.
+The `[PvP]` section of the config file configures the Expedition module of kcauto-kai.
 
 #### `Enabled`
 
