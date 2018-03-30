@@ -24,7 +24,7 @@ There are three ways to specify ships or categories: by position in the shiplist
 
 * By position in shiplist &mdash; the format is `P:[shiplist sort]:[start count from]:[count offset]`
   * `shiplist sort` &mdash; `N` for sorting by date acquired, `C` for sorting by class, `L` for sorting by level
-  * `start count from` & mdash; `S` for starting the offset count from the start of the list, `E` for starting the offset count from the end of the list
+  * `start count from` &mdash; `S` for starting the offset count from the start of the list, `E` for starting the offset count from the end of the list
   * `count offset` &mdash; an integer indicating which entry the desired ship is, relative to the start or end of the list specified in the previous section
   * > **Examples**: `P:C:E:1` for the last (1st from the end) ship in the shiplist when sorting by class, `P:N:S:53` for the 53rd ship from the start of the shiplist when sorting by date acquired
 * By ship name &mdash; the format is `S:[ship name]:[level filter]:[lock filter]:[ring filter]`
@@ -35,7 +35,7 @@ There are three ways to specify ships or categories: by position in the shiplist
   * > **Examples**: `S:I-8:>50:L:_` to select any I-8s that are over level 50 and are locked, `S:I-168:_:_:R` to select any I-168s that are ringed
 * By class &mdash; the format is `C:[ship class]:[level filter]:[lock filter]:[ring filter]`
   * `ship class` &mdash; class of ships to switch in (ex: `AO`, `SS`, `CAV`, etc)
-  * `level filter` & mdash; `>##` to only select ships above the specified level, `<##` to only select ships below the specified level, or `_` to not filter on levels at all
+  * `level filter` &mdash; `>##` to only select ships above the specified level, `<##` to only select ships below the specified level, or `_` to not filter on levels at all
   * `lock filter` &mdash; `L` to only select ships that are heart-locked, `N` to only select ships that are not heart-locked, or `_` to not filter on heart-locks at all
   * `ring filter` &mdash; `R` to only select ships that are ringed, `N` to only select ships that are not ringed, or `_` to not filter on rings at all
   * > **Examples**: `C:CAV:>50:L:N` to select any CAVs that are over level 50, are locked, but not ringed, `C:DD:_:_:_` to select any DD
