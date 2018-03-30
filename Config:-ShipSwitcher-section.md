@@ -38,4 +38,4 @@ There are three ways to specify ships or categories: by position in the shiplist
   * `level filter` & mdash; `>##` to only select ships above the specified level, `<##` to only select ships below the specified level, or `_` to not filter on levels at all
   * `lock filter` &mdash; `L` to only select ships that are heart-locked, `N` to only select ships that are not heart-locked, or `_` to not filter on heart-locks at all
   * `ring filter` &mdash; `R` to only select ships that are ringed, `N` to only select ships that are not ringed, or `_` to not filter on rings at all
-  * > **Examples**: `C:CAV:>50:L:N` to select any CAVs that are over level 50, are locked, but not ringed, `C:DD:_:_:_` to select any DDs
+  * > **Examples**: `C:CAV:>50:L:N` to select any CAVs that are over level 50, are locked, but not ringed, `C:DD:_:_:_` to select any DD
