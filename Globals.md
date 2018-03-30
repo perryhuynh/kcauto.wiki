@@ -2,7 +2,7 @@
 
 #### `SIKULI_SCANRATE`
 
-Specifies how many times per second the Sikuli image scan should be fired (a lower number results in less scans per second). If the machine running kcauot-kai has a weaker CPU/VM and the Live Combat engine is causing issues, lowering this value might help alleviate the CPU load.
+Specifies how many times per second the Sikuli image scan should be fired (a lower number results in less scans per second). If the machine running kcauto-kai has a weaker CPU/VM and the Live Combat engine is causing issues, lowering this value might help alleviate the CPU load.
 
 > Default: 20
 
