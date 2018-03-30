@@ -12,4 +12,4 @@ Comma-delimited list of expeditions the specified Fleet should be randomly sent 
 
 For non-Event and Event Node and Boss Support expeditions, please take care to not specify any other expedition for the fleet. These expeditions are automatically reset after a combat sortie and the re-dispatched at the beginning of the next cycle.
 
-> **Supported expeditions: `1` ~ `40`, `9998` (Event Node Support), `9999` (Event Boss Support)
+> **Supported expeditions**: `1` ~ `40`, `9998` (Event Node Support), `9999` (Event Boss Support)
