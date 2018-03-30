@@ -10,7 +10,7 @@ Whether or not the global ScheduledSleep of kcauto-kai should be enabled. This w
 
 When the global ScheduledSleep should begin, specified in HHMM 24-hour format.
 
-> **Valid values: 4-digit number between 0000 and 2359 (with leading 0s)**
+> **Valid values**: 4-digit number between 0000 and 2359 (with leading 0s)
 
 #### `SleepLength`
 
