@@ -29,7 +29,7 @@ There are three ways to specify ships or categories: by position in the shiplist
   * > **Examples**: `P:C:E:1` for the last (1st from the end) ship in the shiplist when sorting by class, `P:N:S:53` for the 53rd ship from the start of the shiplist when sorting by date acquired
 * By ship name &mdash; the format is `S:[ship name]:[level filter]:[lock filter]:[ring filter]`
   * `ship name` &mdash; corresponding name of the generated asset for the ship, with the asset name being in the format `shiplist_ship_[ship name].png`. The assets for submarines have already been created (ex: `I-8`, `I-168`, etc), but any other ships will need their asset generated manually by the user
-  * `level filter` & mdash; `>##` to only select ships above the specified level, `<##` to only select ships below the specified level, or `_` to not filter on levels at all
+  * `level filter` &mdash; `>##` to only select ships above the specified level, `<##` to only select ships below the specified level, or `_` to not filter on levels at all
   * `lock filter` &mdash; `L` to only select ships that are heart-locked, `N` to only select ships that are not heart-locked, or `_` to not filter on heart-locks at all
   * `ring filter` &mdash; `R` to only select ships that are ringed, `N` to only select ships that are not ringed, or `_` to not filter on rings at all
   * > **Examples**: `S:I-8:>50:L:_` to select any I-8s that are over level 50 and are locked, `S:I-168:_:_:R` to select any I-168s that are ringed
