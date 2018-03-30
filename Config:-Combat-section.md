@@ -8,7 +8,7 @@ Whether or not the Combat module of kcauto-kai should be enabled.
 
 #### `Engine`
 
-Specify which Combat engine kcauto-kai should use for sorties. The Live Combat engine automatically tracks your fleet's position as it travels around the map and automatically chooses the formation and night battle based on the node details specified in the map's corresponding JSON file. The Legacy Combat engine defaults every node to Line Ahead/Combinedfleet Formation 4 and declined night battle. Overriding this requires specifying the formations and night battles by the combat node count (see [`Formations`](#Formations) and [`NightBattles`](#NightBattles), respectively). Overriding the formation and night battle by combat node count also works for the Live engine. The Live Combat engine also supports overriding formation and night battle by the Node name.
+Specify which Combat engine kcauto-kai should use for sorties. The Live Combat engine automatically tracks your fleet's position as it travels around the map and automatically chooses the formation and night battle based on the node details specified in the map's corresponding JSON file. The Legacy Combat engine defaults every node to Line Ahead/Combinedfleet Formation 4 and declined night battle. Overriding this requires specifying the formations and night battles by the combat node count (see [`Formations`](#formations) and [`NightBattles`](#nightbattles), respectively). Overriding the formation and night battle by combat node count also works for the Live engine. The Live Combat engine also supports overriding formation and night battle by the Node name.
 
 > **Valid values**: `live` for the Live Combat engine, `legacy` for the Legacy Combat engine
 
@@ -50,6 +50,8 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `RetreatLimit`
 
+The damage threshold at which kcauto-kai will retreat the fleet from its sortie. Any 
+
 > **Valid values**: `heavy`, `moderate`, `minor`
 
 #### `RepairLimit`
@@ -60,24 +62,23 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `LBASGroups`
 
-*Optional.* Comma delimited list of LBAS groups to enable for the sortie.
+*Optional.* Comma delimited list of LBAS groups to enable for the sortie. Enabled groups will be resupplied and their fatigue checked (if the `CheckFatigue` [`MiscOption`](#miscoptions) is enabled) pre-sortie.
 
 > **Valid LBAS groups**: `1` ~ `3`
 
-#### `LBASGroup1Nodes`
+#### `LBASGroup1Nodes`, `LBASGroup2Nodes`, and `LBASGroup3Nodes`
 
-*Optional.* 
+*Optional.* Zero or two comma-delimited Nodes that the active LBAS Group should be assigned to. Zero implies that the LBAS Group is on Air Defense duties (no nodes specified).
 
-#### `LBASGroup2Nodes`
-
-*Optional.* 
-
-#### `LBASGroup3Nodes`
-
-*Optional.* 
+> **Examples**: `A, E` means that the LBAS Group will be assigned to nodes A and E; ` ` (empty string) means that the LBAS Group is on Air Defense so it will be resupplied but not assigned any nodes
 
 #### `MiscOptions`
 
-*Optional.* 
+*Optional.* Comma-delimited list of valid miscellaneous options.
+
+* `CheckFatigue` &mdash; checks the Fleet and active LBAS Groups' fatigue/morale. If they are fatigued, the combat will be delayed until their morale naturally recovers. For LBAS Groups they will be set to Rest mode during this duration.
+* `ReserveDocks` &mdash; if there is only one repair dock available while repairing, the remaining ships that must be repaired will be bucketed by default, regardless of their repair timer.
+* `PortCheck` &mdash; checks if there is a warning pre-sortie indicating that the port is full, meaning that you will not receive any ship drops. If the port is full, the sortie time is delayed 15 minutes. This check is on by default for Event maps.
+* `ClearStop` &mdash; stops the Combat module once the map is cleared. Only valid for EOs and Event maps. EO clears are determined by receiving a medal, and Event map clears are determined by the additional clear screens that typically occurs upon Event map clears.
 
 > **Valid options**: `CheckFatigue`, `ReserveDocks`, `PortCheck`, `ClearStop`
