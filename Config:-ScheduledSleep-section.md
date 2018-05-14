@@ -1,20 +1,20 @@
 The `[ScheduledSleep]` section of the config file configures the ScheduledSleep module of kcauto-kai. It is highly recommended that at least one of the ScheduledSleep settings are turned on, as an excessive number of combat sorties and/or expeditions has been known to cause catbombs.
 
-#### `SleepEnabled`
+#### `ScriptSleepEnabled`
 
-Whether or not the global ScheduledSleep of kcauto-kai should be enabled. This will make the entirety of kcauto-kai to pause at the specified Start Time for the specified Length every day.
+Whether or not the ScheduledSleep of the kcauto-kai script should be enabled. This will make the entirety of kcauto-kai to pause at the specified Start Time for the specified Length every day.
 
 > **Valid values**: `True` to enable global ScheduledSleep, `False` to disable
 
-#### `SleepStartTime`
+#### `ScriptSleepStartTime`
 
-When the global ScheduledSleep should begin, specified in HHMM 24-hour format.
+When the ScheduledSleep of the kcauto-kai script should begin, specified in HHMM 24-hour format.
 
 > **Valid values**: 4-digit number between 0000 and 2359 (with leading 0s)
 
-#### `SleepLength`
+#### `ScriptSleepLength`
 
-How many hours the global ScheduledSleep should last for.
+How many hours the kcauto-kai script's ScheduledSleep should last for.
 
 > **Valid values**: integer or float
 
