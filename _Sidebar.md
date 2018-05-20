@@ -7,6 +7,7 @@
   * **Config file**
     * [General](/mrmin123/kcauto-kai/wiki/Config:-General-section)
     * [ScheduledSleep](/mrmin123/kcauto-kai/wiki/Config:-ScheduledSleep-section)
+    * [ScheduledStop](/mrmin123/kcauto-kai/wiki/Config:-ScheduledStop-section)
     * [Expeditions](/mrmin123/kcauto-kai/wiki/Config:-Expeditions-section)
     * [PvP](/mrmin123/kcauto-kai/wiki/Config:-PvP-section)
     * [Combat](/mrmin123/kcauto-kai/wiki/Config:-Combat-section)
