@@ -14,12 +14,12 @@ For example, if one has a separate `orel.cfg` with the configuration set up spec
 
 ### `debug`
 
-Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debug <image_file_name> <optional:match_similarity>`
+Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debug <window_name> <image_file_name> <optional:match_similarity>`
 
-Useful for both debugging and asset generation. Running kcauto-kai with this argument will run a single Sikuli `findAll` command and list all matches for the specified `image_file_name` matching the optional `match_similarity` (defaults to 0.8). Useful for checking for matches against a fixed element in the game and tweaking similarity thresholds or the asset itself as needed.
+Useful for both debugging and asset generation. Running kcauto-kai with this argument will run a single Sikuli `findAll` command and list all matches for the specified `image_file_name` matching the optional `match_similarity` (defaults to 0.8) in the window matched by `window_name`. Useful for checking for matches against a fixed element in the game and tweaking similarity thresholds or the asset itself as needed.
 
 ### `debugc`
 
-Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debugc <image_file_name> <optional:match_similarity>`
+Usage: `java -jar <path_to_sikuli>/sikulix.jar -r <path_to_kcauto_kai>/kcauto-kai.sikuli -- debugc <window_name> <image_file_name> <optional:match_similarity>`
 
-Useful for both debugging and asset generation. Running kcauto-kai with this argument will continuously run the Sikuli `findAll` command and list all matches for the specified `image_file_name` matching the optional `match_similarity` (defaults to 0.8). Useful for checking for matches against animated or moving elements in the game and tweaking similarity thresholds or the asset itself as needed. Use `ctrl+c` to halt the process.
+Useful for both debugging and asset generation. Running kcauto-kai with this argument will continuously run the Sikuli `findAll` command and list all matches for the specified `image_file_name` matching the optional `match_similarity` (defaults to 0.8) in the window matched by `window_name`. Useful for checking for matches against animated or moving elements in the game and tweaking similarity thresholds or the asset itself as needed. Use `ctrl+c` to halt the process.
