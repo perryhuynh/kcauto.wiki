@@ -12,11 +12,11 @@ Specify which Combat engine kcauto-kai should use for sorties. The Live Combat e
 
 > **Valid values**: `live` for the Live Combat engine, `legacy` for the Legacy Combat engine
 
-#### `FleetMode`
+#### `Fleets`
 
-*Optional.* Specify which type of fleet the sortieing fleet is. This value is used during pre-sortie checks, post-combat damage checks, automatic FCF resolution, for tracking the fleet's position in the Live Combat engine, and for filtering which ships to repair.
+*Optional.* Which fleet presets to use for Combat sorties, using the FleetSwitcher module. Fleet presets will be cycled every sortie, in the order they are specified. Note that the fleet preset number is based on the order in which fleet presets are displayed in the fleet preset recall screen, not the fleet preset save screen. A failure in switching to the correct fleet will stop kcauto-kai.
 
-> **Valid values**: ` ` (empty string represents the standard fleet), `ctf`, `stf`, `transport`, `striking`
+> **Valid values**: list of integers `1`~`12`
 
 #### `Map`
 
@@ -24,11 +24,19 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 > **Valid values**: `1-1` ~ `6-5`, `E-1` ~ `E-8` (when applicable)
 
-#### `CombatNodes`
+#### `FleetMode`
 
-*Optional.* Max number of combat nodes the fleet should go through. After hitting this number of combat nodes, kcauto-kai will retreat from battle.
+*Optional.* Specify which type of fleet the sortieing fleet is. This value is used during pre-sortie checks, post-combat damage checks, automatic FCF resolution, for tracking the fleet's position in the Live Combat engine, and for filtering which ships to repair.
 
-> **Valid values**: any positive integer
+> **Valid values**: ` ` (empty string represents the standard fleet), `ctf`, `stf`, `transport`, `striking`
+
+#### `RetreatNodes`
+
+*Optional.* List of max number of combat nodes the fleet should go through and node names where kcauto-kai should retreat from battle. If multiple integer values are specified, the smallest integer value is chosen, and the script will retreat from battle after hitting that number of combat nodes. Retreating via node name is only available in Live engine mode.
+
+> **Valid values**: list of at most one positive integer and any number of alpha-numeric node names
+
+> **Examples**: `C, D, F, 3` kcauto-kai will retreat after reaching node C, D, F, or any third combat node (Live Engine only)
 
 #### `NodeSelects`
 
