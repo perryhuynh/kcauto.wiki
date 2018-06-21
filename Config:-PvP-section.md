@@ -8,6 +8,6 @@ Whether or not the PvP module of kcauto-kai should be enabled. None of the PvP m
 
 #### `Fleet`
 
-Which fleet preset to use for PvPs, using the FleetSwitcher module. Note that the fleet preset number is based on the order in which fleet presets are displayed in the fleet preset recall screen, not the fleet preset save screen. A failure in switching to the correct fleet will stop kcauto-kai.
+*Optional.* Which fleet preset to use for PvPs, using the FleetSwitcher module. Note that the fleet preset number is based on the order in which fleet presets are displayed in the fleet preset recall screen, not the fleet preset save screen. A failure in switching to the correct fleet will stop kcauto-kai.
 
 > **Valid values**: any integer `1`~`12`
