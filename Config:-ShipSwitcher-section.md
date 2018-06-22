@@ -1,24 +1,24 @@
-The `[ShipSwitcher]` section of the config file configures the ShipSwitcher module of kcauto-kai.
+The `[ShipSwitcher]` section of the config file configures the ShipSwitcher module of kcauto.
 
 #### `Enabled`
 
-Whether or not the ShipSwitcher module of kcauto-kai should be enabled.
+Whether or not the ShipSwitcher module of kcauto should be enabled.
 
 > **Valid values**: `True` to enable the ShipSwitcher module, `False` to disable
 
 #### `Slot1Criteria` ~ `Slot6Criteria`
 
-*Optional.* Comma-separated list of criteria. At least one criteria is required if kcauto-kai is to switch ships for the designated slot.
+*Optional.* Comma-separated list of criteria. At least one criteria is required if kcauto is to switch ships for the designated slot.
 
-* `damage` &mdash; ship in slot will be switched out if it at or above the `RepairLimit` threshold set in the [Combat section](mrmin123/kcauto-kai/wiki/Config:-Combat-section#repairlimit) of the config, or if the ship is being repaired.
+* `damage` &mdash; ship in slot will be switched out if it at or above the `RepairLimit` threshold set in the [Combat section](/mrmin123/kcauto/wiki/Config:-Combat-section#repairlimit) of the config, or if the ship is being repaired.
 * `fatigue` &mdash; ship in slot will be switched out if it fatigued.
-* `sparkle` &mdash; ship in slot will be switched out if is sparkled. Please note that kcauto-kai has no way of knowing **how** sparkled a ship is, so a ship may be swapped out with 50 morale since it is still considered sparkled.
+* `sparkle` &mdash; ship in slot will be switched out if is sparkled. Please note that kcauto has no way of knowing **how** sparkled a ship is, so a ship may be swapped out with 50 morale since it is still considered sparkled.
 
 > **Valid criteria**: `damage`, `fatigue`, `sparkle`
 
 #### `Slot1Ships` ~ `Slot6Ships`
 
-*Optional.* Comma-separated list of ships or category of ships to switch into the slot. At least one entry is required if kcauto-kai is to switch ships for the designated slot.
+*Optional.* Comma-separated list of ships or category of ships to switch into the slot. At least one entry is required if kcauto is to switch ships for the designated slot.
 
 There are three ways to specify ships or categories: by position in the shiplist, by ship name (I-13, I-8, etc), and by class (AO, SS, SSV, etc). Please note that it is not possible to mix these three different methods for one slot. For specifying by ship name and class, it is also possible to filter on levels, heart-lock states, and ring-states. Due to the complexity of this section, it is strongly recommended that the [webUI](https://mrmin123.github.io/kcauto-kai/) be used to generate the config when using the ShipSwitcher.
 
