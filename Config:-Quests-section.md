@@ -1,8 +1,8 @@
-The `[Quests]` section of the config file configures the Quests module of kcauto-kai.
+The `[Quests]` section of the config file configures the Quests module of kcauto.
 
 #### `Enabled`
 
-Whether or not the Quests module of kcauto-kai should be enabled. None of the Quests module's behavior is customizable at the moment.
+Whether or not the Quests module of kcauto should be enabled. None of the Quests module's behavior is customizable at the moment.
 
 > **Valid values**: `True` to enable the Quests module, `False` to disable
 
