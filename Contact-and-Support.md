@@ -1,15 +1,11 @@
 # Contact and Support
 
-Please submit bugs and feature requests on the [kcauto-kai issue tracker](https://github.com/mrmin123/kcauto-kai/issues).
+Please submit bugs and feature requests on the [kcauto issue tracker](https://github.com/mrmin123/kcauto/issues).
 
-If you have any questions after reading the [FAQ](https://github.com/mrmin123/kcauto-kai/wiki/FAQ), want to keep up with kcauto-kai news, or follow general kcauto-kai-related discussion, please join the [**kcauto-kai Discord server**](https://discord.gg/smAhRKw). The Discord server has little to no moderation but please abide by the rules. **Do not** use the Discord server as a general issue and feature request dumping ground: use the [kcauto-kai issue tracker](https://github.com/mrmin123/kcauto-kai/issues) instead.
+If you have any questions after reading the [FAQ](/mrmin123/kcauto/wiki/FAQ), want to keep up with kcauto news, or follow general kcauto-related discussion, please join the [**kcauto Discord server**](https://discord.gg/KEHSmUs). The Discord server has little to no moderation but please abide by the rules. **Do not** use the Discord server as a general issue and feature request dumping ground: use the [kcauto issue tracker](/mrmin123/kcauto/issues) instead.
 
-For more general Kantai Collection discussion or KAGA support, please use the [sister Discord server](https://discord.gg/2tt5Der) (not managed by the developer of kancolle-auto/kcauto-kai).
+There is also the the [Kancolle Auto Discord server](https://discord.gg/2tt5Der), maintained by the developer of KAGA. Join this server for KAGA updates, unofficial kcauto news and help, and general Kantai Collection discussion.
+
+If you need to get in touch with the developer of kcauto, please join the official kcauto server or DM **mrmin123#4639** on Discord. Please allow up to 24h for a response due to my busy schedule.
 
 The developer is not on any social media platforms.
-
-# Support the dev
-
-Consider supporting the developer on [Patreon](https://www.patreon.com/mrmin123) or [MakerSupport](https://www.makersupport.com/mrmin123)!
-
-<a href="https://www.patreon.com/mrmin123"><img src="https://c5.patreon.com/external/logo/become_a_patron_button.png" width="130" /></a>
