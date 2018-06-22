@@ -1,26 +1,26 @@
-The `[Combat]` section of the config file configures the Combat and Repair modules of kcauto-kai.
+The `[Combat]` section of the config file configures the Combat and Repair modules of kcauto.
 
 #### `Enabled`
 
-Whether or not the Combat module of kcauto-kai should be enabled.
+Whether or not the Combat module of kcauto should be enabled.
 
 > **Valid values**: `True` to enable the Combat module, `False` to disable
 
 #### `Engine`
 
-Specify which Combat engine kcauto-kai should use for sorties. The Live Combat engine automatically tracks your fleet's position as it travels around the map and automatically chooses the formation and night battle based on the node details specified in the map's corresponding JSON file. The Legacy Combat engine defaults every node to Line Ahead/Combinedfleet Formation 4 and declined night battle. Overriding this requires specifying the formations and night battles by the combat node count (see [`Formations`](#formations) and [`NightBattles`](#nightbattles), respectively). Overriding the formation and night battle by combat node count also works for the Live engine. The Live Combat engine also supports overriding formation and night battle by the Node name.
+Specify which Combat engine kcauto should use for sorties. The Live Combat engine automatically tracks your fleet's position as it travels around the map and automatically chooses the formation and night battle based on the node details specified in the map's corresponding JSON file. The Legacy Combat engine defaults every node to Line Ahead/Combinedfleet Formation 4 and declined night battle. Overriding this requires specifying the formations and night battles by the combat node count (see [`Formations`](#formations) and [`NightBattles`](#nightbattles), respectively). Overriding the formation and night battle by combat node count also works for the Live engine. The Live Combat engine also supports overriding formation and night battle by the Node name.
 
 > **Valid values**: `live` for the Live Combat engine, `legacy` for the Legacy Combat engine
 
 #### `Fleets`
 
-*Optional.* Which fleet presets to use for Combat sorties, using the FleetSwitcher module. Fleet presets will be cycled every sortie, in the order they are specified. Note that the fleet preset number is based on the order in which fleet presets are displayed in the fleet preset recall screen, not the fleet preset save screen. A failure in switching to the correct fleet will stop kcauto-kai.
+*Optional.* Which fleet presets to use for Combat sorties, using the FleetSwitcher module. Fleet presets will be cycled every sortie, in the order they are specified. Note that the fleet preset number is based on the order in which fleet presets are displayed in the fleet preset recall screen, not the fleet preset save screen. A failure in switching to the correct fleet will stop kcauto.
 
 > **Valid values**: list of integers `1`~`12`
 
 #### `Map`
 
-Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are only valid when there is an Event occurring **and** kcauto-kai has been updated with the necessary assets for the maps (map panel image and map JSON). Please check the issue tracker for an [issue marked with the event tag](https://github.com/mrmin123/kcauto-kai/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aevent+) when an event is occurring. Typically these assets are maintained in a separate branch for the duration of the event.
+Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are only valid when there is an Event occurring **and** kcauto-kai has been updated with the necessary assets for the maps (map panel image and map JSON). Please check the issue tracker for an [issue marked with the event tag](/mrmin123/kcauto/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aevent+) when an event is occurring. Typically these assets are maintained in a separate branch for the duration of the event.
 
 > **Valid values**: `1-1` ~ `6-5`, `E-1` ~ `E-8` (when applicable)
 
@@ -32,11 +32,11 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `RetreatNodes`
 
-*Optional.* List of max number of combat nodes the fleet should go through and node names where kcauto-kai should retreat from battle. If multiple integer values are specified, the smallest integer value is chosen, and the script will retreat from battle after hitting that number of combat nodes. Retreating via node name is only available in Live engine mode.
+*Optional.* List of max number of combat nodes the fleet should go through and node names where kcauto should retreat from battle. If multiple integer values are specified, the smallest integer value is chosen, and the script will retreat from battle after hitting that number of combat nodes. Retreating via node name is only available in Live engine mode.
 
 > **Valid values**: list of at most one positive integer and any number of alpha-numeric node names
 
-> **Examples**: `C, D, F, 3` kcauto-kai will retreat after reaching node C, D, F, or any third combat node (Live Engine only)
+> **Examples**: `C, D, F, 3` kcauto will retreat after reaching node C, D, F, or any third combat node (Live Engine only)
 
 #### `NodeSelects`
 
@@ -62,7 +62,7 @@ Specify which map to sortie the fleet to. Event maps (E-1, and so forth) are onl
 
 #### `RetreatLimit`
 
-The damage threshold at which if any of the ship(s) in the fleet(s) are at or above the specified damage threshold, kcauto-kai will retreat from the sortie.
+The damage threshold at which if any of the ship(s) in the fleet(s) are at or above the specified damage threshold, kcauto will retreat from the sortie.
 
 > **Valid values**: `heavy` (taiha), `moderate` (chuuha), `minor` (shouha)
 
