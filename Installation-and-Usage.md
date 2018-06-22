@@ -15,7 +15,7 @@ All browsers, viewers, and operating systems are compatible as long as the entir
 
 Users not comfortable with the command line and looking for a GUI solution can use [KAGA](https://github.com/waicool20/KAGA) to both create the config and run kcauto. Please note that KAGA is not developed by the developer of kcauto, and there may be times when KAGA is not compatible with the latest version of kcauto.
 
-If you have issues installing or getting kcauto-kai to run, please refer to the [FAQ](mrmin123/kcauto-kai/wiki/FAQ) before opening an issue ticket.
+If you have issues installing or getting kcauto to run, please refer to the [FAQ](mrmin123/kcauto-kai/wiki/FAQ) before opening an issue ticket.
 
 # Tips and Tricks
 
