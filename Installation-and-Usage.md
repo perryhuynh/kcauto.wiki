@@ -5,6 +5,7 @@ All browsers, viewers, and operating systems are compatible as long as the entir
 # Installation and Usage
 
 1. Install [Java JRE 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+    * **Unix only**: Install additional packages: `wmctrl xdotool tesseract-ocr libopencv-core2.4v5 libhighgui2.4` (or your distribution's equivalent)
 2. Install [SikuliX 1.1.3](https://launchpad.net/sikuli/sikulix/1.1.3) with option 1 (Pack 1) selected
 3. Download kcauto either by downloading the repo or cloning it
 4. Set up kcauto's config file using the [web interface](https://mrmin123.github.io/kcauto/) or by opening the local copy of `docs/index.html` in a browser
