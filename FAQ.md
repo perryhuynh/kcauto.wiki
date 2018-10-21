@@ -48,6 +48,16 @@ Specific errors:
 
 99% of the time this error is due to a scaling issue in your browser/viewer or operating system. Set your browser/viewer scaling to 100% (1x) and your operating system scaling/DPI to 100% (1x) and try again. The Kantai Collection game screen should be 800 pixels wide and 640 pixels tall. You can verify this by taking a screenshot. Different game screen dimensions or scaling is not compatible with kcauto and will cause it to fail on startup.
 
+#### &#8226; kcauto runs but gets a `FindFailed` error in PvP/Expedition/ShipSwitcher and crashes
+
+Since the HTML5 update, Kantai Collection has offloaded rendering of some of the text to the system. This means that some of the text in the game will be displayed differently on different machines, operating systems, and browsers, making it difficult for kcauto to match on these text-based regions.
+
+This issue can be alleviated by turning on ClearType and/or Smooth Edges of Screen Fonts on Windows machines. If this fails or does not apply to you, you can try lowering the `TEXT_SIMILARITY` and/or `SHIP_LIST_SIMILARITY` values in `kca_globals.py`. If this also fails, you will have to re-generate the problematic assets and replace the ones that come with kcauto.
+
+#### &#8226; kcauto runs but crashes once it gets to the repair or fleet composition screen
+
+This is due to finicky OCR of the ship count. While UIs 2~5 should all be supported, UIs 4 and 5 seem to have the best compatibility with OCR of the ship count.
+
 #### &#8226; kcauto starts, but I immediately get a `SyntaxError`
 
 Specific error:
