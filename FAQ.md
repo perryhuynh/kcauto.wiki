@@ -46,7 +46,7 @@ Specific errors:
 * `AttributeError: 'NoneType' object has no attribute 'mouseMove'` or
 * `FindFailed` error looking for `kc_reference_point.png`)
 
-99% of the time this error is due to a scaling issue in your browser/viewer or operating system. Set your browser/viewer scaling to 100% (1x) and your operating system scaling/DPI to 100% (1x) and try again. The Kantai Collection game screen should be 800 pixels wide and 640 pixels tall. You can verify this by taking a screenshot. Different game screen dimensions or scaling is not compatible with kcauto and will cause it to fail on startup.
+99% of the time this error is due to a scaling issue in your browser/viewer or operating system. Set your browser/viewer scaling to 100% (1x) and your operating system scaling/DPI to 100% (1x) and try again. The Kantai Collection game screen should be 1200 pixels wide and 720 pixels tall. You can verify this by taking a screenshot. Different game screen dimensions or scaling is not compatible with kcauto and will cause it to fail on startup.
 
 #### &#8226; kcauto runs but gets a `FindFailed` error in PvP/Expedition/ShipSwitcher and crashes
 
